@@ -1,0 +1,786 @@
+#EXTM3U
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="AELatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/A%26E_Network_logo.svg/960px-A%26E_Network_logo.svg.png",A&E Latin America (1080p)
+http://38.250.174.39:8199/play/a012/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="ANCTelevision.co@SD" tvg-logo="https://i.imgur.com/xjTU14t.jpg",ANC Television (720p)
+https://live.amelbatv.co:81/anctvlive/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="ATVColombia.co@SD" tvg-logo="https://i.imgur.com/C4KVCRp.jpeg",ATV Colombia
+https://movil.ejeserver.com/live/atvcol.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="AupurTelevision.co@SD" tvg-logo="https://i.imgur.com/FTv7zpJ.jpeg",Aupur Television (1080p)
+https://canal.aupurtv.co/live/stream/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="AvivamientoTV.co@SD" tvg-logo="https://i.imgur.com/ydoBp3b.png",Avivamiento TV (1080p) [Not 24/7]
+https://s1.abntelevision.com/avivamientoabr/stream/avivamientohd/avivamientohd/playlist.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="AXNLatinAmerica.us@Andes" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png",AXN Latin America Andes (1080p)
+http://38.250.174.39:8199/play/a03e/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="BendicionChannel.co@HD" tvg-logo="https://i.imgur.com/yKzV7m7.png",Bendicion Channel (720p)
+https://s.emisoras.tv:8081/bendicionchannel/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="BethelColombia.co@SD" tvg-logo="https://i.imgur.com/BYdMsLL.png",Bethel Colombia (720p)
+http://138.121.15.230:9002/BETHEL/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="BluRadio.co@SD" tvg-logo="https://i.imgur.com/w2t8CGT.png",Blu Radio (720p)
+https://mdstrm.com/live-stream-playlist/58d1921a72e2b22e2905e493.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="BuenisimaRadioTV.co@SD" tvg-logo="https://i.imgur.com/URKDlOZ.png",Buenisima Radio TV
+https://canal.mediaserver.com.co/live/buenisimatv.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="BUMTelevision.co@SD" tvg-logo="https://i.imgur.com/I0eGYI0.png",BUM Television (720p) [Not 24/7]
+https://movil.ejeserver.com/live/visiondorada.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="Cablenoticias.co@SD" tvg-logo="https://i.imgur.com/FfhOGR9.png",Cablenoticias (1080p)
+http://181.78.211.244:8005/play/a09u/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="CaliTV.co@SD" tvg-logo="https://i.imgur.com/2312Luq.png",CaliTV (1080p)
+https://tdcdigital-streams.github.io/iptv/CaliTV.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="Canal1.co@SD" tvg-logo="https://i.imgur.com/YFywPLC.png",Canal 1 (Colombia) (1080p)
+http://190.109.2.92:8000/play/a010/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="Canal2AlpavisionNeiva.co@SD" tvg-logo="https://i.imgur.com/Yv8XIGW.png",Canal 2 Alpavision Neiva (720p) [Not 24/7]
+https://stmv1.voxtvhd.com.br/alpavision/alpavision/playlist.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="Canal8Sincelejo.co@SD" tvg-logo="https://i.imgur.com/6lAA8lL.png",Canal 8 Sincelejo (720p)
+http://181.78.21.38:8000/play/a0df/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="Canal8TVPlus.co@SD" tvg-logo="https://i.imgur.com/peOIG1F.png",Canal 8 TV+ (720p)
+https://movil.ejeserver.com/live/canal8tv.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="Canal9Cosespu.co@SD" tvg-logo="https://i.imgur.com/w5e1d8k.png",Canal 9 Cosespu
+https://video2.lhdserver.es/canal9cosespu/live.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="Canal12Valledupar.co@SD" tvg-logo="https://i.imgur.com/2xqMZrE.png",Canal 12 Valledupar (1080p)
+http://181.78.8.199:8000/play/a0e4/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="Canal55TelemoriscoTV.co@SD" tvg-logo="https://i.imgur.com/9BwZyhM.jpg",Canal 55 Telemorisco TV (1080p)
+https://canal.mediaserver.com.co/live/telemorisco.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="CanalCalimaTV.co@SD" tvg-logo="https://i.imgur.com/6YxtyUR.jpeg",Canal Calima TV (720p)
+https://movil.ejeserver.com/live/calimatv.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="CanalCapital.co@SD" tvg-logo="https://i.imgur.com/zAYtbYi.png",Canal Capital (1080p)
+http://138.121.15.230:9002/CANAL-CAPITAL/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="CanalCHD.co@SD" tvg-logo="https://i.imgur.com/cNv1MPs.jpeg",Canal CHD
+https://vs20.live.opencaster.com/canalchd2025_8d99626c/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="CanalCineDios.co@SD" tvg-logo="https://i.imgur.com/S4xqZgV.png",Canal Cine Dios
+https://canal.mediaserver.com.co/live/cinedios.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="CanalCongreso.co@SD" tvg-logo="https://i.imgur.com/erJDwtY.jpeg",Canal Congreso (1080p)
+http://138.121.15.230:9002/CANAL-CONGRESO/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="CanalDos.co@SD" tvg-logo="https://i.imgur.com/BYsyNHZ.jpg",Canal Dos (720p)
+http://131.221.41.94/hls/canal2.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="CanalInstitucional.co@SD" tvg-logo="https://i.imgur.com/hqfQVrU.png",Canal Institucional (1080p)
+http://190.109.2.92:8000/play/a00z/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="CanalMasTelevision.co@SD" tvg-logo="https://i.imgur.com/ODMa27W.jpg",Canal Mas Television (720p)
+https://movil.ejeserver.com/live/teledoradahd.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="CanalNets.co@SD" tvg-logo="https://i.imgur.com/edaAexc.png",Canal Nets (720p) [Not 24/7]
+https://movil.ejeserver.com/live/nets.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="CanalOracionConSon.co@SD" tvg-logo="https://i.imgur.com/rfnFqU3.png",Canal Oracion Con Son (1080p)
+https://canal.mediaserver.com.co/live/oracionconson.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="CanalPyC.co@SD" tvg-logo="https://i.imgur.com/3qxBDhV.png",Canal PyC (720p)
+https://live20.bozztv.com/akamaissh101/ssh101/pyctelevision/playlist.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="CanalRCN.co@SD" tvg-logo="https://i.imgur.com/5PhTaHp.png",Canal RCN (1080p)
+http://38.134.250.110:8000/play/a00i/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="CanalTelefamilia.co@SD" tvg-logo="https://i.imgur.com/D1s1Q3k.png",Canal Telefamilia (360p) [Not 24/7]
+https://stmv2.voxtvhd.com.br/telefamilia/telefamilia/playlist.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="CanalTelesantiago.co@SD" tvg-logo="https://i.imgur.com/DmkH5p8.jpg",Canal Telesantiago (1080p)
+https://stream.canaltelesantiago.com:8000/play/TELESANTIAGO/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="CanalTRO.co@SD" tvg-logo="https://i.imgur.com/ZS5WTCd.png",Canal TRO (1080p)
+http://138.94.3.106:8000/play/a07i/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="CanalTROPlus.co@SD" tvg-logo="https://i.imgur.com/Vs1H6bK.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160",Canal TRO + (1080p) [Geo-blocked]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160
+https://liveingesta118.cdnmedia.tv/canaltro2live/smil:troplus.smil/playlist.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="CanalTV3.co@SD" tvg-logo="https://i.imgur.com/pyeBDpg.jpeg",Canal TV3 (720p) [Not 24/7]
+https://streaming.telenetdigital.net.co:8086/canal3tv/stream.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="CanalWomtv.co@SD" tvg-logo="https://i.imgur.com/Nr4muMP.jpeg",Canal Womtv (720p)
+https://live.amelbatv.co:81/womtvlive/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="CanicaTV.co@SD" tvg-logo="https://i.imgur.com/RuQDwTt.jpeg",Canica TV (240p)
+https://stmv4.voxtvhd.com.br/canicatv/canicatv/playlist.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="CaracolHD2.co@SD" tvg-logo="https://i.imgur.com/Fww94l9.png",Caracol HD2 (1080p)
+http://181.78.14.26:4000/play/a00d/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="CaracolInternacional.co@SD" tvg-logo="https://i.imgur.com/h7LWbt5.png",Caracol Internacional (1080p)
+http://45.5.117.57:8200/play/a0e9/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="CaracolTV.co@SD" tvg-logo="https://i.imgur.com/WbfdJbk.png",Caracol TV (1080p)
+http://38.211.118.56:50002/play/a0gq/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="CartoonNetworkLatinAmerica.us@NorthAtlantic" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",Cartoon Network Latin America North Atlantic (1080p)
+http://45.173.12.70:8000/play/a0fj
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="Cinecanal.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/CinecanalLA.png/960px-CinecanalLA.png",Cinecanal (1080p)
+http://15.204.246.24:8080/CinecanalHD/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="CitytvBogota.co@SD" tvg-logo="https://i.imgur.com/h7K9EW9.png",Citytv Bogota (1080p)
+http://138.121.15.230:9002/CITY-TV/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="ClaroMusicaTV.co@SD" tvg-logo="https://i.imgur.com/vrSFUwv.png",Claro Musica TV (1080p)
+http://45.171.64.30:6060/play/a010
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="CMBTelevision.co@SD" tvg-logo="https://i.imgur.com/akGKPsk.png",CMB Television (1080p)
+https://cdn1.cmbcolombia.tv/bethesda/video.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="CNCBugavision.co@SD" tvg-logo="https://i.imgur.com/zJAwnvd.png",CNC Bugavision (720p)
+https://movil.ejeserver.com/live/cncbuga.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="CNCMedellin.co@HD" tvg-logo="https://i.imgur.com/J1f4fNq.png",CNC Medellin (1080p)
+http://138.94.3.106:8000/play/a02o/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="CNCPereira.co@SD" tvg-logo="https://i.imgur.com/5vJ0aXH.png",CNC Pereira (720p)
+https://cloudvideo.servers10.com:8081/latinchaneltv/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="CNCSantanderdeQuilichao.co@SD" tvg-logo="https://i.imgur.com/LNl2o9q.jpg",CNC Santander de Quilichao (480p)
+https://movil.ejeserver.com/live/cncsantander.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="CNCTulua.co@SD" tvg-logo="https://i.imgur.com/NCzpcqm.png",CNC Tulua (1080p)
+https://live.amelbatv.co:81/cnctulualive/index.fmp4.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="CNCValledupar.co@SD" tvg-logo="https://i.imgur.com/y5N6PCg.jpg",CNC Valledupar (720p)
+https://live20.bozztv.com/akamaissh101/ssh101/cncvalledupar1/playlist.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="ComedyCentralLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png",Comedy Central Latin America (1080p)
+http://38.250.174.39:8199/play/a01d/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="Cosmovision.co@SD" tvg-logo="https://i.imgur.com/bj7Jd2q.png",Cosmovision (720p)
+https://lbgo.bozztv.com/ssh101/ssh101/Cosmovisión/playlist.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="Cristovision.co@SD" tvg-logo="https://i.imgur.com/XIhCUY9.png",Cristovision (720p)
+https://5fc584f3f19c9.streamlock.net/cristovision/videocristovision/playlist.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="DiscoveryChannelLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png",Discovery Channel Latin America (1080p)
+http://45.171.64.30:6060/play/a032/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="DiscoveryKidsLatinAmerica.us@Colombia" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Discovery_Kids_2021_2D_sin_wordmark.svg/960px-Discovery_Kids_2021_2D_sin_wordmark.svg.png",Discovery Kids Latin America Colombia (1080p)
+http://38.134.250.110:8000/play/a003/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="DisneyChannelLatinAmerica.ar@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg",Disney Channel Latin America (1080p)
+http://38.250.174.39:8199/play/a03h/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="DisneyChannelLatinAmerica.ar@Center" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg",Disney Channel Latin America Center (1080p)
+http://181.78.8.199:8000/play/a0dn/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="DisneyJrLatinAmerica.ar@North" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg",Disney Jr. Latin America (1080p)
+http://190.14.10.19:16000/play/a02d/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="DisneyJrLatinAmerica.ar@NorthHD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg",Disney Jr. Latin America North HD (1080p)
+http://181.78.14.26:4000/play/a073/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="DSports.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/DirecTV_Sports_Latin_America_%282018%29.png/960px-DirecTV_Sports_Latin_America_%282018%29.png",DSports (1080p)
+http://38.187.7.252:8000/play/a03d/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="ELatinAmerica.us@Colombia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/E%21_Logo_2012.svg/500px-E%21_Logo_2012.svg.png",E! Latin America Colombia (1080p)
+http://38.134.250.110:8000/play/a00x/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="Eduvision.co@SD" tvg-logo="https://i.imgur.com/ppBdqel.png",Eduvision (1080p)
+https://stmv3.voxtvhd.com.br/conex2/conex2/playlist.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="ElMundodelCampo.co@SD" tvg-logo="https://i.imgur.com/xG2apUG.jpeg",El Mundo del Campo (1080p)
+http://181.78.21.38:8000/play/a040/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="ESPN2LatinAmerica.us@Colombia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/ESPN2_logo.svg/960px-ESPN2_logo.svg.png",ESPN 2 Latin America Colombia (1080p)
+http://38.211.118.56:50002/play/a0fa/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="ESPN3LatinAmerica.us@South" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png",ESPN 3 Latin America (1080p)
+http://38.250.174.39:8199/play/a01l/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="ESPN4LatinAmerica.us@South" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png",ESPN 4 Latin America (1080p)
+http://38.250.174.39:8199/play/a03i/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="ESPN5LatinAmerica.us@South" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/ESPN_5_logo.svg/960px-ESPN_5_logo.svg.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18",ESPN 5 Latin America (720p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18
+https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/espn5-mux/playlist.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="ESPN6LatinAmerica.us@SD" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/ESPN_6_logo.svg/960px-ESPN_6_logo.svg.png",ESPN 6 Latin America (1080p)
+http://38.250.174.39:8199/play/a01a/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="ESPNLatinAmerica.us@Colombia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png",ESPN Latin America Colombia (1080p)
+http://181.78.211.244:8005/play/a08q/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="Eureka.co@SD" tvg-logo="https://i.imgur.com/WgnZPol.png",Eureka (1080p) [Geo-blocked]
+https://mdstrm.com/live-stream-playlist/6952e02d19eabace52e2885f.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="FoodNetworkLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png",Food Network Latin America (1080p)
+http://168.196.127.137:6001/play/a09v/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="FrecuenciaFTV.co@SD" tvg-logo="https://i.imgur.com/Cw5k96N.png",Frecuencia F TV (1080p)
+https://tv.frecuenciaf.com/live/envivo_1080p4000kbs/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="FXLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/960px-FX_International_logo.svg.png",FX Latin America (1080p)
+http://15.204.246.24:8080/FXHD/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="HGTVLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/HGTV_US_Logo_2015.svg/960px-HGTV_US_Logo_2015.svg.png",HGTV Latin America (1080p)
+http://38.87.224.19:2220/play/a01p/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="History2LatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/History2_logo_%282022%29.svg/500px-History2_logo_%282022%29.svg.png",History 2 Latin America (1080p)
+http://138.121.15.230:9002/HISTORY-2/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="HistoryLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png",History Latin America (1080p)
+http://15.204.246.24:8080/HistoryHD/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="HogarTV.co@SD" tvg-logo="https://i.imgur.com/zqovMhf.png",Hogar TV (1080p)
+http://181.78.211.244:8005/play/a06w/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="HolaTVLatinAmerica.us@Panregional" tvg-logo="https://i.imgur.com/i0Qexxd.png",Hola! TV Latin America (720p)
+https://streaming.onnethn.com/HOLA_TV/playlist.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="HuilaTV.co@SD" tvg-logo="https://i.imgur.com/hFlGHNZ.png",Huila TV (1080p)
+https://server.asilivehd.com:3333/live/huilatvlive.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="InvestigationDiscoveryLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png",Investigation Discovery Latin America (1080p)
+http://38.250.174.39:8199/play/a03f/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="KaluTV.co@SD" tvg-logo="https://i.imgur.com/MO4w3OT.jpeg",Kalu TV (1080p)
+https://tv.kaludecolombia.com/memfs/d71c0104-4752-4690-bdbf-19aa849da6c4.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="LaMoradaRadioTV.co@SD" tvg-logo="https://i.imgur.com/E3wDEX5.png",La Morada Radio TV (720p)
+https://movil.ejeserver.com/live/lamoradatv.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="LifetimeLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Logo_Lifetime_2020.svg/960px-Logo_Lifetime_2020.svg.png",Lifetime Latin America (1080p)
+http://138.121.15.230:9002/LIFETIME/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="MarsellaTV.co@SD" tvg-logo="https://i.imgur.com/wwYOa00.png",Marsella TV
+https://stmv2.voxtvhd.com.br/marsella/marsella/playlist.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="MasMusicaFM.co@SD" tvg-logo="https://i.imgur.com/tCg7owd.png",MasMusica FM (720p)
+https://movil.ejeserver.com/live/masmusica.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="MaxTV.co@HD" tvg-logo="https://gia.tv/streams/pstream/209851.png",MaxTV [Not 24/7]
+https://inliveserver.com:1936/8078/8078/playlist.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="MCITelevision.co@SD" tvg-logo="https://pbs.twimg.com/profile_images/1836009952420274177/FfYonU6r_400x400.jpg",MCI Television (1080p)
+https://video.ejeserver.com/live/mcitelevision.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="MemoriasdelCorazon.co@SD" tvg-logo="https://i.imgur.com/sVLDzzM.png",Memorias del Corazon (1080p)
+http://190.60.41.52:25000/play/a051/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="MemoriasTVSeries.co@SD" tvg-logo="https://i.imgur.com/ohCSMhY.png",Memorias TV Series (1080p)
+http://190.60.41.52:25000/play/a053/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="MemoriasTVToons.co@SD" tvg-logo="https://i.imgur.com/2fiiNCz.png",Memorias TV Toons (1080p)
+http://190.60.41.52:25000/play/a054/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="MemoriasTVTropical.co@SD" tvg-logo="https://i.imgur.com/Y9GFDcV.png",Memorias TV Tropical (1080p)
+http://190.60.41.52:25000/play/a055/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="Momento24.co@SD" tvg-logo="https://i.imgur.com/kLy6w9e.jpeg",Momento24
+https://backupmaxmedia.hvmultiplay.com/hls/stream2/momento24.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="MTVLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png",MTV Latin America (1080p)
+http://15.204.246.24:8080/MTVHD/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="NationalGeographicLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png",National Geographic Latin America (1080p)
+http://15.204.246.24:8080/NatGeoHD/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="NickJrLatinAmerica.us@Panregional" tvg-logo="https://i.imgur.com/KT4tdQs.png",Nick Jr. Latin America (1080p)
+https://streaming.onnethn.com/NICK_JR/playlist.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="NickelodeonLatinAmerica.us@Panregional" tvg-logo="https://i.imgur.com/E84jnP8.png",Nickelodeon Latin America (1080p)
+http://181.78.79.131:8000/play/a0qm
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="NoticiasRCN.co@SD" tvg-logo="https://i.imgur.com/FMX4QCM.png",Noticias RCN (720p)
+https://jmp2.uk/plu-67d9b0ebc290c9499046e88f.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="Noticiero90Minutos.co@SD" tvg-logo="https://i.imgur.com/ThaRRCN.png",Noticiero 90 Minutos (1080p)
+https://play.cdn.enetres.net/621B146D29C541AFB1507809F038F471021/021/playlist.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="NSTV.co@SD" tvg-logo="https://i.imgur.com/ES6xFAv.png",NSTV (1080p)
+https://sistemastr.tropicalmoonmedia.com/live/2C7CA6CECC9B8F8C3A07315FDA110936/21.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="NTN24.co@SD" tvg-logo="https://i.imgur.com/UoKmSAP.png",NTN24 (1080p)
+https://stream1.bitred.cl/ntn24/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="NuestraTeleInternacional.co@SD" tvg-logo="https://i.imgur.com/JoGQqmP.png",Nuestra Tele Internacional (1080p)
+https://stream1.bitred.cl/nuestra-tele/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="OasisTV.co@SD" tvg-logo="https://i.imgur.com/VKYzFpZ.png",Oasis TV (Colombia) (720p) [Not 24/7]
+https://5e85d90130e77.streamlock.net/6020/6020/playlist.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="OndambientalTV.co@SD" tvg-logo="https://i.imgur.com/u5804Au.jpg",Ondambiental TV (360p)
+https://stmv4.voxtvhd.com.br/ondastereo/ondastereo/playlist.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="OrigenChannel.co@SD" tvg-logo="https://i.imgur.com/QI3b4HI.png",Origen Channel (1080p) [Geo-blocked]
+https://play.cdn.enetres.net/6E5C615AA5FF4123ACAF0DAB57B7B8DC022/022/playlist.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="PancheTelevision.co@SD" tvg-logo="https://i.imgur.com/BJVlOVA.jpeg",Panche Television
+https://vs20.live.opencaster.com/panche_3c70d368/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="ParrandaVallenata.co@SD" tvg-logo="https://i.imgur.com/BzBX7Qx.jpeg",Parranda Vallenata (720p)
+https://backupmaxmedia.hvmultiplay.com/hls/stream3/parrandavallenata.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="RadioLaKalle969FMBogota.co@SD" tvg-logo="https://www.tdtparatodos.tv/sites/default/files/la_kalle.png",Radio La Kalle 96.9 FM Bogota (720p)
+https://mdstrm.com/live-stream-playlist/58d191f07290fbb058025843.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="RadiolaTV.co@SD" tvg-logo="https://i.imgur.com/3AXjotA.jpg",Radiola TV (1080p)
+http://158.172.217.18:8000/play/a01k/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="Radionica.co@SD" tvg-logo="https://i.imgur.com/fMThEZ2.png",Radionica (720p)
+https://streaming.rtvc.gov.co/TV_Radionica_live/live-750/playlist.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="RaizalTV.co@SD" tvg-logo="https://i.imgur.com/qWNSxq8.png",Raizal TV (1080p)
+http://190.60.41.52:25000/play/a03f/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="RCNHD2.co@SD" tvg-logo="https://i.imgur.com/SrMPTfc.png",RCN HD2 (1080p)
+http://181.78.14.26:4000/play/a07m/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="RCNMas.co@SD" tvg-logo="https://i.imgur.com/MJzuRAN.png",RCN Mas (1080p)
+http://45.224.96.220:18000/play/a098/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="RCNNovelas.co@SD" tvg-logo="https://i.imgur.com/9wxdWNQ.png",RCN Novelas (1080p)
+https://cdnlive.klicgo.net/rcnnovelas/live/playlist.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="RedPlus.co@SD" tvg-logo="https://i.imgur.com/kuqkTMC.png",Red+ (1080p)
+https://inforedvos.lcdn.claro.net.co/Content/HLS_HLS_DIR/Live/channel(REDMASHDWEB)/master.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="Reyali.co@SD" tvg-logo="https://i.imgur.com/YmFjnsF.png",Reyali (614p)
+https://eu1.servers10.com:8081/8090/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="RumbaTV.co@SD" tvg-logo="https://i.imgur.com/WtVpWwI.png",Rumba TV (1080p)
+http://38.134.250.110:8000/play/a01p/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="SalsaGordaTelevision.co@SD" tvg-logo="https://i.imgur.com/3IhYd7G.jpg",Salsa Gorda Television (1080p)
+https://stmv1.voxtvhd.com.br/salsagorda/salsagorda/playlist.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="SalsaLatinaFM.co@SD" tvg-logo="https://i.imgur.com/uDJPCju.png",Salsa Latina FM (720p)
+https://tv.streamingmedia.com.co/live/salsa-latina-fm/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="SantelTV.co@SD" tvg-logo="https://i.imgur.com/jmJx0jo.png",Santel TV
+https://tv3.bitstreaming.net:3540/live/santeltvlive.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="SatelCanal4.co@SD" tvg-logo="https://i.imgur.com/DCBjzd6.png",Satel Canal 4
+https://server.asilivehd.com/live/canal4tv.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="SenalColombia.co@SD" tvg-logo="https://i.imgur.com/Y9x16vl.png",Senal Colombia (1080p)
+http://138.121.15.230:9002/SENAL-COLOMBIA/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="SoonaTV.co@SD" tvg-logo="https://i.imgur.com/Pk8zzTL.jpeg",Soona TV
+https://vs20.live.opencaster.com/soonatv_a1a564a9/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="Space.ar@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/SpaceLogo.svg/960px-SpaceLogo.svg.png",Space (1080p)
+http://45.171.64.30:6060/play/a04n/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="StudioUniversalLatinAmerica.us@Colombia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/StudioUniversal2016.png/960px-StudioUniversal2016.png",Studio Universal Latin America Colombia (1080p)
+http://45.171.64.30:2000/play/a04o/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="SupermusicaTV.co@SD" tvg-logo="https://i.imgur.com/MiVs42N.jpeg",Supermusica TV (720p)
+https://backupmaxmedia.hvmultiplay.com/hls/stream4/supermusica.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="SuramTV.co@SD" tvg-logo="https://i.imgur.com/2N9LCES.png",Suram TV (720p)
+https://us.streaminghd.cl/suramtv/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="TDIColombia.co@SD" tvg-logo="https://i.imgur.com/svNeBNv.png",TDI Colombia (1080p)
+https://live.amelbatv.co:81/tdicolombiatv/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="TeleAmiga.co@SD" tvg-logo="https://i.imgur.com/gBZFZNv.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160",Tele Amiga (480p) [Not 24/7]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160
+https://liveingesta118.cdnmedia.tv/teleamigatvlive/smil:dvrlive.smil/playlist.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="TeleMocoaCanal10.co@SD" tvg-logo="https://i.imgur.com/XHtpEfu.png",Tele Mocoa Canal 10 (720p)
+https://live.amelbatv.co:81/telemocoalive/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="TeleSanJacinto.co@SD" tvg-logo="https://i.imgur.com/t8aT4eT.png",Tele San Jacinto (720p)
+https://vs20.live.opencaster.com/sjradio_4c916ece/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="TeleVid.co@SD" tvg-logo="https://i.imgur.com/OZ4kiXP.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160",Tele Vid (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160
+https://liveingesta118.cdnmedia.tv/televidtvlive/smil:rtmp01.smil/playlist.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="TeleAndes.co@SD" tvg-logo="https://i.imgur.com/0kZrwD3.png",TeleAndes (720p)
+https://eu1.servers10.com:8081/teleandes/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="Teleantioquia.co@SD" tvg-logo="https://i.imgur.com/6WMV2Az.png",Teleantioquia (1080p)
+http://138.121.15.230:9002/TELEANTIOQUIA/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="Telebolivar.co@SD" tvg-logo="https://i.imgur.com/dYhnVoV.png",Telebolivar (720p)
+https://tvstreaming.albpo.com/memfs/18dd99fc-d98e-41ad-b5e8-03f2d7f98bdb.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="Telecafe.co@SD" tvg-logo="https://i.imgur.com/28XmS1J.png",Telecafe (Colombia) (1080p)
+http://138.121.15.230:9002/TELECAFE/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="Telecaribe.co@SD" tvg-logo="https://i.imgur.com/E35cXHt.png",Telecaribe (1080p)
+http://138.121.15.230:9002/TELECARIBE/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="TelecaribePlus.co@SD" tvg-logo="https://i.imgur.com/su7Y5bC.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160",Telecaribe Plus (720p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160
+https://liveingesta118.cdnmedia.tv/telecaribetvlive/smil:rtmp02.smil/playlist.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="Teleislas.co@SD" tvg-logo="https://i.imgur.com/aKHGRyk.png",Teleislas (576p)
+http://181.78.211.244:8005/play/a08d/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="Telemedellin.co@SD" tvg-logo="https://i.imgur.com/6NGOIhH.png",Telemedellin (1080p)
+http://181.78.82.130:8000/play/a0ru/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="TeleNostalgia.co@SD" tvg-logo="https://i.imgur.com/WZeMZNy.png",TeleNostalgia (1080p)
+http://38.134.250.110:8000/play/a01q/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="Telepacifico.co@SD" tvg-logo="https://i.imgur.com/39hy97J.png",Telepacifico (1080p)
+http://138.121.15.230:9002/TELEPACIFICO/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="TeleQuindio.co@SD" tvg-logo="https://i.imgur.com/bJWj5ja.png",TeleQuindio (1080p)
+https://live20.bozztv.com/akamaissh101/ssh101/telequindio/playlist.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="Telesangil.co@SD" tvg-logo="https://i.ibb.co/27Pzdvw/cropped-TELESANGIL-LOGO-1.png",Telesangil (720p)
+https://live20.bozztv.com/akamaissh101/ssh101/telesangil/playlist.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="TeveColombia.co@SD" tvg-logo="https://i.imgur.com/vPwiJTw.png",TeveColombia (720p) [Not 24/7]
+https://cloud6.livescast.com:3900/live/tevecolombialive.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="TLCLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png",TLC Latin America (1080p)
+http://38.134.250.110:8000/play/a00n/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="TNTLatinAmerica.us@Colombia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png",TNT Latin America Colombia (1080p)
+http://181.78.211.244:8005/play/a09g/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="TNTSeriesLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/TNT_Series_2025.svg/1920px-TNT_Series_2025.svg.png",TNT Series Latin America (1080p)
+http://168.196.127.137:6001/play/a095/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="Tooncast.us@Panregional" tvg-logo="https://i.imgur.com/3yXRbQy.png",Tooncast (1080p)
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/69.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="Trece.co@SD" tvg-logo="https://i.imgur.com/jsuXXIg.png",Trece (Colombia) (1080p)
+http://190.60.46.228:8888/play/a030/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="TuUniversoTV.co@SD" tvg-logo="https://i.imgur.com/e6esjLZ.jpg",Tu Universo TV (720p)
+https://5bf8041cb3fed.streamlock.net/TUUNIVERSOTV/TUUNIVERSOTV/playlist.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="TV3LaPlata.co@SD" tvg-logo="https://i.imgur.com/uRMq5HC.jpeg",TV3 La Plata (480p)
+https://live.amelbatv.co:81/teleopita/index.fmp4.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="TVGolfoUraba.co@SD" tvg-logo="https://i.imgur.com/Nd5axnS.png",TV Golfo Uraba
+https://stmv7.voxtvhd.com.br/golfo/golfo/playlist.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="TVIpiales.co@SD" tvg-logo="https://i.imgur.com/ONkLzdn.jpg",TV Ipiales (720p)
+https://server.asilivehd.com/live/tvipiale.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="TVRivera.co@SD" tvg-logo="https://i.imgur.com/BmwZNWm.png",TV Rivera [Not 24/7]
+https://movil.ejeserver.com/live/tvrivera.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="TVAgro.co@SD" tvg-logo="https://i.imgur.com/9nzY7Ch.png",TVAgro (1080p)
+http://186.33.57.100:8000/play/a1t8/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="TVGracia.co@SD" tvg-logo="https://i.imgur.com/tMl4ISO.png",TVGracia
+https://vs20.live.opencaster.com/diego_57244803/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="TVNGlobal.co@SD" tvg-logo="https://i.imgur.com/1TcZUzH.png",TVN Global
+https://videostreaming2.vsgtech.co:3470/live/canaltvnlive.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="UMCTV.co@SD" tvg-logo="https://i.imgur.com/YQUK4wO.png",UMC TV (720p)
+https://streaming5.globalhostla.com/rtplive/unamirad/playlist.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="UniversalTVLatinAmerica.us@Colombia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Universal_TV_logo.svg/960px-Universal_TV_logo.svg.png",Universal TV Latin America Colombia (1080p)
+http://38.134.250.110:8000/play/a006/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="USANetworkLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/USA_Network_logo_%282016%29.svg/960px-USA_Network_logo_%282016%29.svg.png",USA Network Latin America (1080p)
+http://138.121.15.230:9002/USA/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="VallenatoInternacional.us@SD" tvg-logo="https://i.imgur.com/rVKroNW.png",Vallenato Internacional (720p) [Not 24/7]
+https://59a564764e2b6.streamlock.net/vallenato/vallenatom/playlist.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="VeoTelevision.co@SD" tvg-logo="https://i.imgur.com/9tZae88.png",Veo Television
+https://movil.ejeserver.com/live/veotv.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="ViveTV.co@SD" tvg-logo="https://i.imgur.com/25CFHpB.png",Vive TV (1080p)
+http://192.144.113.132:1935/live/ViveTV/playlist.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="WarnerChannel.us@Colombia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Warner_Channel_2026.svg/960px-Warner_Channel_2026.svg.png",Warner Channel Colombia (1080p)
+http://38.134.250.110:8000/play/a029/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="WinSports.co@SD" tvg-logo="https://i.imgur.com/DuSSrHV.png",Win Sports (1080p)
+http://138.121.15.230:9002/WIN-SPORT/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="WinPlusFutbol.co@SD" tvg-logo="https://i.imgur.com/0UN87vB.png",Win+ Futbol (1080p)
+http://190.61.42.218:9000/play/a01s/index.m3u8
+#EXTINF:-1 group-title="🇨🇴 COLOMBIA" tvg-id="Zoom.co@SD" tvg-logo="https://i.imgur.com/euy5zp6.png",Zoom (Colombia) (1080p)
+http://138.121.15.230:9002/ZOOM/index.m3u8
+#EXTINF:-1 group-title="⚽ DEPORTES" tvg-id="AmericaSports.ar@SD" tvg-logo="https://i.imgur.com/GOQ9zOI.png",America Sports (1080p)
+http://200.50.155.180:8010/play/a0h0d/index.m3u8
+#EXTINF:-1 group-title="⚽ DEPORTES" tvg-id="AS3SportTV.ve@SD" tvg-logo="https://i.ibb.co/bRmGbsyV/A3-SPORTTV.jpg",AS3 Sport TV (1080p)
+https://streamtv.as3sport.online:3394/hybrid/play.m3u8
+#EXTINF:-1 group-title="⚽ DEPORTES" tvg-id="AyMSports.mx@SD" tvg-logo="https://i.imgur.com/yu3Bpbd.png",AyM Sports (1080p)
+http://168.196.127.137:6001/play/a06v/index.m3u8
+#EXTINF:-1 group-title="⚽ DEPORTES" tvg-id="AztecaDeportesNetwork.mx@SD" tvg-logo="https://match-images.icdb.tv/5913207f2494844101287828e87625eb.jpg",Azteca Deportes Network (720p)
+http://38.194.226.190:8000/play/a02r/index.m3u8
+#EXTINF:-1 group-title="⚽ DEPORTES" tvg-id="beINSports1.qa@MENA" tvg-logo="https://i.imgur.com/Vtk2cGI.png",beIN Sports 1 (720p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8
+#EXTINF:-1 group-title="⚽ DEPORTES" tvg-id="beINSports2.qa@MENA" tvg-logo="https://i.imgur.com/vUJZSvs.png",beIN Sports 2 (720p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8
+#EXTINF:-1 group-title="⚽ DEPORTES" tvg-id="beINSports3.qa@MENA" tvg-logo="https://i.imgur.com/UYSMao3.png",beIN Sports 3 (720p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_3_fhd/index.m3u8
+#EXTINF:-1 group-title="⚽ DEPORTES" tvg-id="beINSports4.qa@MENA" tvg-logo="https://i.imgur.com/vwAgJNi.png",beIN Sports 4 (1080p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_4_fhd/index.m3u8
+#EXTINF:-1 group-title="⚽ DEPORTES" tvg-id="beINSports5.qa@MENA" tvg-logo="https://i.imgur.com/2Rha5aY.png",beIN Sports 5 (1080p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_5_fhd/index.m3u8
+#EXTINF:-1 group-title="⚽ DEPORTES" tvg-id="beINSports6.qa@MENA" tvg-logo="https://i.imgur.com/0wBdLYb.png",beIN Sports 6 (1080p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_6_fhd/index.m3u8
+#EXTINF:-1 group-title="⚽ DEPORTES" tvg-id="beINSports7.qa@MENA" tvg-logo="https://i.imgur.com/iODFwZi.png",beIN Sports 7 (1080p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_7_fhd/index.m3u8
+#EXTINF:-1 group-title="⚽ DEPORTES" tvg-id="beINSports8.qa@MENA" tvg-logo="https://i.imgur.com/CaFEyVn.png",beIN Sports 8 (1080p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_8_fhd/index.m3u8
+#EXTINF:-1 group-title="⚽ DEPORTES" tvg-id="beINSports.qa@MENA" tvg-logo="https://i.imgur.com/RLrMBlm.png",beIN Sports (720p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_hd/index.m3u8
+#EXTINF:-1 group-title="⚽ DEPORTES" tvg-id="beINSportsEnglish1.qa@SD" tvg-logo="https://i.imgur.com/uqVwDrB.png",beIN Sports English 1 (1080p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_en_hd/index.m3u8
+#EXTINF:-1 group-title="⚽ DEPORTES" tvg-id="beINSportsEnglish2.qa@SD" tvg-logo="https://i.imgur.com/dWNbCyx.png",beIN Sports English 2
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1313540
+#EXTINF:-1 group-title="⚽ DEPORTES" tvg-id="beINSportsNews.qa@SD" tvg-logo="https://i.imgur.com/ZNjQzR5.png",beIN Sports News (1080p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sports_news/index.m3u8
+#EXTINF:-1 group-title="⚽ DEPORTES" tvg-id="beINSportsUSA.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/BeIN_Sports_logo_%28vertical_version%29.svg/500px-BeIN_Sports_logo_%28vertical_version%29.svg.png",beIN Sports USA (1080p)
+http://edge02.cdn.omxx.net/live/en/us/unit/bein_sports/index.m3u8
+#EXTINF:-1 group-title="⚽ DEPORTES" tvg-id="beINSportsXtra1.qa@SD" tvg-logo="https://i.imgur.com/O9lTxQA.png",beIN Sports Xtra 1 (1080p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_1_hd/index.m3u8
+#EXTINF:-1 group-title="⚽ DEPORTES" tvg-id="beINSportsXtra2.qa@SD" tvg-logo="https://i.imgur.com/08Y2CW1.png",beIN Sports Xtra 2 (1080p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_2_hd/index.m3u8
+#EXTINF:-1 group-title="⚽ DEPORTES" tvg-id="beINSportsXtra3.qa@SD" tvg-logo="https://beinsportsksa.net/wp-content/themes/bein/assets/images/channels/logos-_beINSPORTSXTRA3.png",beIN Sports Xtra 3 (1080p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_3_hd/index.m3u8
+#EXTINF:-1 group-title="⚽ DEPORTES" tvg-id="beINSportsXtra4.qa@SD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRclZPKBJ19uLwHVtsdzc0a_SMaxHne7MiyG8KRmB-FlkPwiEMF6YXpp5pG&s=10",beIN Sports Xtra 4 (720p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_4_hd/index.m3u8
+#EXTINF:-1 group-title="⚽ DEPORTES" tvg-id="beINSportsXtra5.qa@SD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSkp6IxRtgjtowTSi2Kc4dwr7IQTWeksc74Dhwczn7xmHUdLtK78r_lVA&s=10",beIN Sports Xtra 5 (720p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_5_hd/index.m3u8
+#EXTINF:-1 group-title="⚽ DEPORTES" tvg-id="beINSportsXtra6.qa@SD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTgsn6DAZ83OYm60D1GTM45z_7Gwg3Mj7hz-SXQ7kCF2bZOx2ZrOo4LnE&s=10",beIN Sports Xtra 6 (720p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_6_hd/index.m3u8
+#EXTINF:-1 group-title="⚽ DEPORTES" tvg-id="beINSportsXtra7.qa@SD" tvg-logo="https://beinsportsksa.net/wp-content/themes/bein/assets/images/channels/beIN_SPORTS_XTRA_07_bein.com_.png",beIN Sports Xtra 7 (720p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_7_hd/index.m3u8
+#EXTINF:-1 group-title="⚽ DEPORTES" tvg-id="beINSportsXtra8.qa@SD" tvg-logo="https://beinsportsksa.net/wp-content/themes/bein/assets/images/channels/beIN_SPORTS_XTRA_08_Bein.com_.png",beIN Sports Xtra 8 (720p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_8_hd/index.m3u8
+#EXTINF:-1 group-title="⚽ DEPORTES" tvg-id="beINSportsXtra9.qa@SD" tvg-logo="https://beinsportsksa.net/wp-content/themes/bein/assets/images/channels/beIN_SPORTS_XTRA_Digital_09_Bein.com_.png",beIN Sports Xtra 9 (720p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_9_hd/index.m3u8
+#EXTINF:-1 group-title="⚽ DEPORTES" tvg-id="beINSPORTSXTRA.us@SD" tvg-logo="https://i.ibb.co/HT49GPmB/XTRA-2.png",beIN SPORTS XTRA (1080p)
+https://bein-xtra-bein.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="⚽ DEPORTES" tvg-id="beINSPORTSXTRAenEspanol.us@SD" tvg-logo="https://i.imgur.com/V562tpO.png",beIN SPORTS XTRA en Espanol (1080p)
+https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8
+#EXTINF:-1 group-title="⚽ DEPORTES" tvg-id="CanalShowsport.ar@SD" tvg-logo="https://i.imgur.com/0L9tW3Z.png",Canal Showsport (720p)
+https://livestream.lumpentv.com.ar/hls/lumpen.m3u8
+#EXTINF:-1 group-title="⚽ DEPORTES" tvg-id="CBSSportsGolazoNetwork.us@SD" tvg-logo="https://i.imgur.com/eMjutHS.png",CBS Sports Golazo Network (720p)
+https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8
+#EXTINF:-1 group-title="⚽ DEPORTES" tvg-id="ClaroSports.mx@SD" tvg-logo="https://i.imgur.com/n0kd17r.png",Claro Sports (1080p)
+http://45.171.64.30:6060/play/a00w/index.m3u8
+#EXTINF:-1 group-title="⚽ DEPORTES" tvg-id="DAZN1.uk@Spain" tvg-logo="https://i.imgur.com/2Z2EmZF.png",DAZN 1 Spain (1080p)
+http://edge02.cdn.omxx.net/live/es/es/unit/dazn_1_fhd/index.m3u8
+#EXTINF:-1 group-title="⚽ DEPORTES" tvg-id="DAZN3.uk@Spain" tvg-logo="https://i.imgur.com/2rXsq2m.png",DAZN 3 Spain (1080p)
+http://edge02.cdn.omxx.net/live/es/es/unit/dazn_3/index.m3u8
+#EXTINF:-1 group-title="⚽ DEPORTES" tvg-id="DAZNCombat.uk@SD" tvg-logo="https://i.postimg.cc/VsW3Jsrz/logo-DAZN-Combat.png",DAZN Combat (684p)
+https://jmp2.uk/plu-64d626ac9b414d000820e2fc.m3u8
+#EXTINF:-1 group-title="⚽ DEPORTES" tvg-id="DAZNF1.uk@Spain" tvg-logo="https://i.imgur.com/yFCr5XX.png",DAZN F1 (1080p)
+http://edge02.cdn.omxx.net/live/es/es/unit/dazn_f1_fhd/index.m3u8
+#EXTINF:-1 group-title="⚽ DEPORTES" tvg-id="DSportsUruguayPremium.uy@SD" tvg-logo="https://i.imgur.com/d2ZVpVo.png",DSports Uruguay Premium (1080p)
+http://186.33.57.100:8000/play/a2o3/index.m3u8
+#EXTINF:-1 group-title="⚽ DEPORTES" tvg-id="ElCanaldelFutbol.ec@SD" tvg-logo="https://i.imgur.com/Wj5ZaJw.png",El Canal del Futbol (576p)
+http://186.33.57.100:8000/play/a2bk/index.m3u8
+#EXTINF:-1 group-title="⚽ DEPORTES" tvg-id="ESPN2.us@SD" tvg-logo="https://i.imgur.com/00tsvjE.png",ESPN 2 (1080p)
+http://23.237.104.27:8080/USA_ESPN2/index.m3u8
+#EXTINF:-1 group-title="⚽ DEPORTES" tvg-id="ESPN2.us@HD" tvg-logo="https://i.imgur.com/00tsvjE.png",ESPN 2 HD (720p)
+http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
+#EXTINF:-1 group-title="⚽ DEPORTES" tvg-id="ESPN2LatinAmerica.us@Argentina" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/ESPN2_logo.svg/960px-ESPN2_logo.svg.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18",ESPN 2 Latin America Argentina
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18
+https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/espn2-mux/playlist.m3u8
+#EXTINF:-1 group-title="⚽ DEPORTES" tvg-id="ESPN3.br@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png",ESPN 3 (1080p)
+http://190.83.2.182:8090/ESPN3/index.m3u8
+#EXTINF:-1 group-title="⚽ DEPORTES" tvg-id="ESPN3LatinAmerica.us@Argentina" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18",ESPN 3 Latin America Argentina
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18
+https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/espn3-mux/playlist.m3u8
+#EXTINF:-1 group-title="⚽ DEPORTES" tvg-id="ESPN4.br@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png",ESPN 4 (1080p)
+http://181.78.197.59:8000/play/a07n/index.m3u8
+#EXTINF:-1 group-title="⚽ DEPORTES" tvg-id="ESPN8TheOcho.us@ESPN8TheOchoHD" tvg-logo="https://images.fubo.tv/channel-config-ui/station-logos/on-dark/espn_8_the_ocho_bw.png",ESPN8: The Ocho (1080p)
+https://d3b6q2ou5kp8ke.cloudfront.net/ESPNTheOcho.m3u8
+#EXTINF:-1 group-title="⚽ DEPORTES" tvg-id="ESPN.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png",ESPN (United States) (1080p)
+http://23.237.104.27:8080/USA_ESPN1/index.m3u8
+#EXTINF:-1 group-title="⚽ DEPORTES" tvg-id="ESPN.us@HD" tvg-logo="https://imgx.fubo.tv/station_logos/espn-hd_c.png",ESPN (United States) HD (720p)
+http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
+#EXTINF:-1 group-title="⚽ DEPORTES" tvg-id="ESPNDeportes.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/ESPN_Deportes.svg/960px-ESPN_Deportes.svg.png",ESPN Deportes (1080p)
+http://168.228.194.242:48002/play/a0of/index.m3u8
+#EXTINF:-1 group-title="⚽ DEPORTES" tvg-id="ESPNLatinAmerica.us@Argentina" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18",ESPN Latin America Argentina
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18
+https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/espn-mux/chunks.m3u8
+#EXTINF:-1 group-title="⚽ DEPORTES" tvg-id="ESPNLatinAmerica.us@Mexico" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36",ESPN Latin America Mexico
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36
+https://lilac19.pontiscloud.com/live/gt/ESPN/index.m3u8
+#EXTINF:-1 group-title="⚽ DEPORTES" tvg-id="ESPNPremium.ar@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/ESPN_Premium_logo.svg/960px-ESPN_Premium_logo.svg.png",ESPN Premium HD
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/116.m3u8
+#EXTINF:-1 group-title="⚽ DEPORTES" tvg-id="ESPNU.us@SD" tvg-logo="https://i.imgur.com/HiBrysh.png",ESPNU (720p)
+http://edge02.cdn.omxx.net/live/en/us/unit/espnu/index.m3u8
+#EXTINF:-1 group-title="⚽ DEPORTES" tvg-id="ESPNU.us@HD" tvg-logo="https://i.imgur.com/HiBrysh.png",ESPNU HD (720p)
+http://85.237.89.160:9590/usa-s/ESPN-U-HD/index.m3u8
+#EXTINF:-1 group-title="⚽ DEPORTES" tvg-id="Esport3.es@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Esport3.svg/960px-Esport3.svg.png",Esport3 (1080p) [Geo-blocked]
+https://directes-tv-cat.3catdirectes.cat/live-content/esport3-hls/master.m3u8
+#EXTINF:-1 group-title="⚽ DEPORTES" tvg-id="Esport3.es@Originals" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Esport3.svg/960px-Esport3.svg.png",Esport3 Originals (1080p) [Not 24/7]
+https://directes-tv-int.3catdirectes.cat/live-content/esport3-hls/master.m3u8
+#EXTINF:-1 group-title="⚽ DEPORTES" tvg-id="FoxSports1.us@HD" tvg-logo="https://i.imgur.com/O9BapV9.png",Fox Sports 1 (720p)
+http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8
+#EXTINF:-1 group-title="⚽ DEPORTES" tvg-id="FoxSports2.us@HD" tvg-logo="https://imgx.fubo.tv/station_logos/fs2_c.png",Fox Sports 2 (1080p)
+http://23.237.104.27:8080/USA_FS1/index.m3u8
+#EXTINF:-1 group-title="⚽ DEPORTES" tvg-id="FoxSports.ar@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/FOX_Sports_logo.svg/960px-FOX_Sports_logo.svg.png",Fox Sports HD
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/1552.m3u8
+#EXTINF:-1 group-title="⚽ DEPORTES" tvg-id="FoxSportsNews.au@SD" tvg-logo="https://i.imgur.com/FhMQrJk.png",Fox Sports News (1080p)
+https://skynewsau-live-premium.akamaized.net/hls/live/2105307/foxsportsnews/live_1080p.m3u8
+#EXTINF:-1 group-title="⚽ DEPORTES" tvg-id="GolazoNetwork.us@SD" tvg-logo="https://images.pluto.tv/channels/63a0e33a45264d000850ed7e/colorLogoPNG_1731835813404.png",Golazo Network (720p)
+https://jmp2.uk/plu-63a0e33a45264d000850ed7e.m3u8
+#EXTINF:-1 group-title="⚽ DEPORTES" tvg-id="ITVDeportes.mx@SD" tvg-logo="https://iili.io/J1kV1Bn.png",ITV Deportes (720p)
+https://thm-it-roku.otteravision.com/thm/it/it.m3u8
+#EXTINF:-1 group-title="⚽ DEPORTES" tvg-id="MovistarDeportes.pe@SD" tvg-logo="https://i.imgur.com/Zt3iE86.png",Movistar Deportes (1080p)
+http://186.33.57.100:8000/play/a2m7/index.m3u8
+#EXTINF:-1 group-title="⚽ DEPORTES" tvg-id="RealMadridTV.es@SD" tvg-logo="https://i.imgur.com/5pMo7dL.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",Real Madrid TV (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+http://90.163.85.113:8093/stream/26/index.m3u8
+#EXTINF:-1 group-title="⚽ DEPORTES" tvg-id="RealMadridTVEnglish.es@SD" tvg-logo="https://i.imgur.com/5pMo7dL.png",Real Madrid TV English
+http://88.212.15.50/live/real_madrid_tv/index.m3u8
+#EXTINF:-1 group-title="⚽ DEPORTES" tvg-id="RealMadridTVEnglish.es@HD" tvg-logo="https://i.imgur.com/5pMo7dL.png",Real Madrid TV English HD (1080p)
+https://rmtv.akamaized.net/hls/live/2043154/rmtv-en-web/master.m3u8
+#EXTINF:-1 group-title="⚽ DEPORTES" tvg-id="SkySports2.mx@SD" tvg-logo="https://i.imgur.com/VM0a8Ny.png",Sky Sports 2 (1080p)
+http://200.115.120.1:8000/play/ca82266/index.m3u8
+#EXTINF:-1 group-title="⚽ DEPORTES" tvg-id="SportsMaxNews.ve@SD" tvg-logo="https://i.imgur.com/IjN1Nhm.png",SportsMax News (1080p)
+http://181.79.86.130:8000/play/a081/index.m3u8
+#EXTINF:-1 group-title="⚽ DEPORTES" tvg-id="Teledeporte.es@SD" tvg-logo="https://i.ibb.co/0jxLdjnY/TDP.png",Teledeporte (720p) [Geo-blocked]
+https://rtvelivestream.rtve.es/rtvesec/tdp/tdp_main.m3u8
+#EXTINF:-1 group-title="⚽ DEPORTES" tvg-id="TNTSports.cl@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/TNT_Sports_2021_logo.svg/960px-TNT_Sports_2021_logo.svg.png",TNT Sports (480p)
+http://205.235.6.29:8000/play/a0xa/index.m3u8
+#EXTINF:-1 group-title="⚽ DEPORTES" tvg-id="TNTSportsPremium.cl@ArgentinaHD" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/TNT_Sports_Premium_%28Argentina%29.png/960px-TNT_Sports_Premium_%28Argentina%29.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail",TNT Sports Premium ArgentinaHD (1080p)
+http://181.78.79.131:8000/play/a0q9
+#EXTINF:-1 group-title="⚽ DEPORTES" tvg-id="TNTSportsPremium.cl@HD" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/TNT_Sports_Premium_%28Argentina%29.png/960px-TNT_Sports_Premium_%28Argentina%29.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail",TNT Sports Premium HD
+https://play-fulltv.com.ar/playtvpre/tntsportschile.m3u8
+#EXTINF:-1 group-title="⚽ DEPORTES" tvg-id="TUDN.mx@SD" tvg-logo="https://i.imgur.com/oT5CAvd.png",TUDN (Mexico) (1080p)
+https://streaming.alwaysdata.net/tudn.php
+#EXTINF:-1 group-title="⚽ DEPORTES" tvg-id="TUDN.us@SD" tvg-logo="https://i.imgur.com/oT5CAvd.png",TUDN (United States) (1080p) [Geo-blocked]
+https://streaming-live-fcdn.api.prd.univisionnow.com/tudn/tudn.isml/hls/tudn.m3u8
+#EXTINF:-1 group-title="⚽ DEPORTES" tvg-id="TyCSports.ar@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/TyC_Sports_logo.svg/960px-TyC_Sports_logo.svg.png",TyC Sports (1080p)
+https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8
+#EXTINF:-1 group-title="⚽ DEPORTES" tvg-id="TyCSportsUSA.ar@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/TyC_Sports_logo.svg/960px-TyC_Sports_logo.svg.png",TyC Sports USA
+http://45.170.130.224:8000/play/a020/index.m3u8
+#EXTINF:-1 group-title="⚽ DEPORTES" tvg-id="ZonaDAZN.it@SD" tvg-logo="https://i.imgur.com/Jop3Vip.png",Zona DAZN (1080p)
+http://edge02.cdn.omxx.net/live/it/it/dazn/dazn-1/index.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="AMC.af@SD",AMC (1080p)
+https://amchls.wns.live/hls/stream.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="SonyChannel.ar@SD",Sony Channel (1080p)
+http://138.121.15.230:9002/SONY/index.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="Space.ar@Panregional",Space (1080p)
+http://190.121.140.222:8081/SPACE/index.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="Space.ar@Panregional",Space (720p)
+https://streaming.onnethn.com/SPACE_HD/playlist.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="StarChannel.bg@SD",Star Channel
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
+http://213.91.179.28:8000/play/a0c9
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="AXN.br@SD",AXN (720p)
+http://170.83.16.50/AXN/index.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="SonyChannel.br@SD",Sony Channel (720p)
+http://170.83.16.50/SONY_CHANNEL/index.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="TCM10HD.br@SD",TCM 10 HD (1080p)
+https://live.tcm10.com.br/tcm10hd/stream.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="TVUniversal.br@SD",TV Universal (480p)
+https://644398c.ha.azioncdn.net/primary/tvuniversal_480p.sdp/playlist.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="StarChannel.cl@SD",Star Channel (720p)
+http://138.121.15.230:9002/STAR-CHANNEL/index.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="Cinemax.cz@Czechia",Cinemax
+http://88.212.15.50/live/test_cinemax_hd_hevc/playlist.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="Cinemax2.cz@Czechia",Cinemax 2
+http://88.212.15.50/live/test_cinemax2_hd_hevc/playlist.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="HBO.cz@SD",HBO
+http://88.212.15.50/live/test_hbo_hd_hevc/playlist.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="HBO2.cz@SD",HBO 2
+http://88.212.15.50/live/test_hbo2_hd_hevc/playlist.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="HBO3.cz@SD",HBO 3
+http://88.212.15.50/live/test_hbo3_hd_hevc/playlist.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="WarnerTV.cz@SD",Warner TV
+http://88.212.15.50/live/warner_tv/index.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="AXNBlack.de@SD",AXN Black
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+http://46.244.99.71:8181/stream/35/index.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="AXNWhite.de@HD",AXN White
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+http://46.244.99.71:8181/stream/50/index.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="ImagenUniversalTV.do@SD",Imagen Universal TV
+https://imagenuniversaltv.net:3771/live/iutvlive.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="TVUniversalEcuador.ec@SD",TV Universal Ecuador (720p)
+https://cdn.mycloudstream.io/hls/live/broadcast/uwcedjt2/index.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="AXN.es@SD",AXN (720p)
+http://edge02.cdn.omxx.net/live/es/es/unit/axn_hd/index.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="Calle13Universal.es@SD",Calle 13 Universal (1080p)
+http://edge02.cdn.omxx.net/live/es/es/unit/calle_13_fhd/index.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="Syfy.es@SD",Syfy (406p)
+http://edge02.cdn.omxx.net/live/es/es/unit/syfy_fhd/index.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="TCM.es@SD",TCM (1080p)
+http://edge02.cdn.omxx.net/live/es/es/unit/tcm/index.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="WarnerTV.es@SD",Warner TV (720p)
+http://edge02.cdn.omxx.net/live/es/es/unit/warner_tv/index.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="Syfy.fr@SD",Syfy
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
+http://99.27.51.147:8080/SYFY/index.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="TCMCinema.fr@SD",TCM Cinema (1080p)
+http://edge02.cdn.omxx.net/live/fr/fr/unit/tcm_cinema/index.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="StarChannelInternational.gr@HD",Star Channel International
+https://livestar.siliconweb.com/starvod/star_int/star_inthd.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="AXNCrime.us@SD",AXN Crime
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+http://88.212.7.14/live/viasat_film/index.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="FX1.ir@SD",FX TV 1
+https://fxtvhls.wns.live/hls/stream.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="FX2.ir@SD",FX TV 2
+https://toonixhls.wns.live/hls/stream.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="CineLatino.mx@SD",CineLatino (720p)
+http://168.196.127.137:6001/play/a08o/index.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="CineLatino.mx@SD",CineLatino (720p)
+http://200.115.120.1:8000/play/ca129/index.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="DistritoComedia.mx@SD",Distrito Comedia (1080p)
+http://15.204.142.109:22880/TELEVISA-PROVEEDOR-DISTRITO-COMEDIA/index.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="DistritoComedia.mx@SD",Distrito Comedia (1080p)
+http://45.5.57.58:8000/play/a07n/index.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="FX.mx@SD",FX (1080p)
+http://edge02.cdn.omxx.net/live/en/us/unit/fxm/index.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="Golden.mx@Panregional",Golden (1080p)
+http://15.204.196.147:22880/RECEPCION-GOLDEN_LAT-FHD/video.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="Golden.mx@Panregional",Golden (1080p)
+http://38.19.41.46:8081/MTV/index.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="GoldenEdge.mx@Panregional",Golden Edge (1080p)
+http://15.204.196.147:22880/RECEPCION-GOLDEN_EDGE-LATAM-FHD/video.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="GoldenEdge.mx@Panregional",Golden Edge (1080p)
+http://38.19.41.46:8081/GOLDENEDGE/index.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="GoldenPlus.mx@SD",Golden Plus (1080p)
+http://45.5.118.152:8000/play/a03p/index.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="GoldenPremier.mx@SD",Golden Premier (1080p)
+http://200.57.28.141:8540/play/a0ln
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="GoldenPremier.mx@SD",Golden Premier (1080p)
+http://200.229.147.210:9999/play/a00k/index.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="GoldenPremier2.mx@SD",Golden Premier 2 (1080p)
+http://200.57.28.141:8540/play/a0lo
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="GoldenPremier2.mx@SD",Golden Premier 2 (1080p)
+http://200.229.147.210:9999/play/a00l/index.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="ParamountNetwork.nl@SD",Paramount Network
+http://195.184.91.188:8080/play/14/index.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="HBO2.pl@SD",HBO 2 (1080p)
+http://185.227.34.179:8080/hbo-2-hd/index.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="HBO3.pl@SD",HBO 3 (1080p)
+http://185.227.34.179:8080/hbo-3-hd/index.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="ParamountNetwork.pl@SD",Paramount Network (1080p)
+http://edge02.cdn.omxx.net/live/pl/pl/unit/paramount_channel_hd/index.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="AXNMovies.pt@SD",AXN Movies (720p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
+http://50.7.120.34:8080/AXN_BLACK/index.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="HBO.ro@SD",HBO (576i)
+https://rundle.tv/proxy5.php?src=https://thor1.syndula001.cfd/h1/usergendx172s9rnd.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="TNT.ru@SD",TNT (576p)
+http://176.118.197.101/THT/index.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="TNT.ru@SD",TNT (576p)
+https://streaming.thestream.cyou/live/38-req_offset_28000000-req_window_0k_v5.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="TNT.ru@HD",TNT HD (1080p)
+http://45.153.24.78/TNT/index.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="FX.tr@HD",FX [Geo-blocked]
+https://saran-live.ercdn.net/fx/index.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="AMCEurope.uk@Spain",AMC Europe Spain (1080p)
+http://edge02.cdn.omxx.net/live/en/us/unit/amc_hd/index.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="AMCEurope.uk@Spain",AMC Europe Spain (720p)
+http://edge02.cdn.omxx.net/live/es/es/unit/amc_hd/index.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="AE.us@East",A&E (1080p)
+http://edge02.cdn.omxx.net/live/en/us/unit/a_and_e/index.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="AELatinAmerica.us@Panregional",A&E Latin America (1080p)
+http://138.121.15.230:9002/A&E/index.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="AELatinAmerica.us@Panregional",A&E Latin America (1080p)
+http://190.93.224.42/AYE/index.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="AMCenEspanol.us@SD",AMC en Espanol (1080p) [Geo-blocked]
+https://amc-amcespanol-1-us.plex.wurl.tv/playlist.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="AMCLatinAmerica.us@Panregional",AMC Latin America (1080p)
+http://138.121.15.230:9002/AMC/index.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="AMCSeriesLatinAmerica.us@Panregional",AMC Series Latin America (1080p)
+http://45.171.64.30:6060/play/a005/index.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="AMCSeriesLatinAmerica.us@Panregional",AMC Series Latin America (1080p)
+https://streaming.onnethn.com/AMC/playlist.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="AXNBlack.us@Bulgary",AXN Black
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
+http://85.14.32.26:8800/udp/239.100.10.17:5000
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="AXNLatinAmerica.us@Panregional",AXN Latin America (1080p)
+http://15.204.246.24:8080/AXNHD/index.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="AXNLatinAmerica.us@CentralAmerica",AXN Latin America (1080p)
+http://138.121.15.230:9002/AXN/index.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="AXNLatinAmerica.us@Andes",AXN Latin America Andes (1080p)
+http://181.78.8.199:8000/play/a0cu/index.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="AXNLatinAmerica.us@Andes",AXN Latin America Andes (1080p)
+http://190.121.140.222:8081/AXN/index.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="AXNLatinAmerica.us@South",AXN Latin America South
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/10.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="AXNWhite.us@SD",AXN White (576i)
+https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/axwhite/usergenx23rnd.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="Cinecanal.us@Pacific",Cinecanal Pacific (1080p)
+http://38.250.174.39:8199/play/a03c/index.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="Cinecanal.us@Pacific",Cinecanal Pacific (1080p)
+http://138.121.15.230:9002/CINECANAL/index.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="Cinecanal.us@South",Cinecanal South
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/17.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="CinemaxLatinAmerica.us@SD",Cinemax Latin America (720p)
+https://streaming.onnethn.com/CINEMAX/playlist.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="FXLatinAmerica.us@Panregional",FX Latin America (1080p)
+http://38.250.174.39:8199/play/a03j/index.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="FXLatinAmerica.us@Panregional",FX Latin America (1080p)
+http://168.196.127.137:6001/play/a05u/index.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="FXLatinAmerica.us@South",FX Latin America South
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/fx-key/chunks.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="",Golden Boy (1080p)
+https://goldenboy.duckhunting.playout.vju.tv/DuckhuntingTV_GoldenBoy/main.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="Golden.mx@Panregional",Golden TV (240p) [Not 24/7]
+https://rpn.bozztv.com/gusa/gusa-goldentv/index.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="HBO2LatinAmerica.us@HD",HBO 2 Latin America HD (1080p)
+http://45.171.64.30:6060/play/a00i/index.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="HBO2LatinAmerica.us@HD",HBO 2 Latin America HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18
+https://bantel-cdn1.iptvperu.tv:1936/Bantel_new/hbo2/chunks.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="HBOComedy.us@East",HBO Comedy (1080p)
+http://edge02.cdn.omxx.net/live/en/us/unit/hbo_comedy/index.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="HBOFamilyLatinAmerica.us@SD",HBO Family Latin America (1080p)
+http://45.171.64.30:6060/play/a00k/index.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="HBOFamilyLatinAmerica.us@SD",HBO Family Latin America
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/92.0.4515.131 Safari/537.36
+https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/HBO_Family/chunks.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="HBOLatinAmerica.us@SD",HBO Latin America (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, como Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18
+https://streaming.onnethn.com/HBO/playlist.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="HBOLatinAmerica.us@SD",HBO Latin America (720p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/92.0.4515.131 Safari/537.36
+https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/HBO/chunks.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="HBOMundiLatinAmerica.us@SD",HBO Mundi Latin America
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18
+https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/cinemax.stream/chunks.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="HBOPopLatinAmerica.us@SD",HBO Pop Latin America (1080p) [Geo-blocked]
+http://15.204.246.24:8080/HBOPOPHD/index.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="HBOSignatureLatinAmerica.us@SD",HBO Signature Latin America
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18
+https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/hbosignature.stream/chunks.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="HBOXtremeLatinAmerica.us@SD",HBO Xtreme Latin America
+http://181.78.61.202:8000/play/a02a
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="HBOXtremeLatinAmerica.us@SD",HBO Xtreme Latin America
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18
+https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/HBO_Xtreme/chunks.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="HBOPlusLatinAmerica.us@SD",HBO+ Latin America (720p) [Geo-blocked]
+http://15.204.246.24:8080/HBOPlusHD/index.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="SonyChannelAndes.us@SD",Sony Channel Andes (1080p)
+http://15.204.246.24:8080/SonyHD/index.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="SonyChannelAndes.us@SD",Sony Channel Andes (1080p)
+http://190.93.224.42/SONY-CHANNEL/index.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="StarChannelLatinAmerica.us@Panregional",Star Channel Latin America (1080p)
+http://15.204.246.24:8080/STARCHANNELHD/index.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="StarChannelLatinAmerica.us@Panregional",Star Channel Latin America (1080p)
+http://38.250.174.39:8199/play/a03k/index.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="StarChannelLatinAmerica.us@South",Star Channel Latin America South
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/51.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="StudioUniversalLatinAmerica.us@Panregional",Studio Universal Latin America (1080p)
+http://38.250.174.39:8199/play/a010/index.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="StudioUniversalLatinAmerica.us@Panregional",Studio Universal Latin America (1080p)
+http://138.121.15.230:9002/STUDIO-UNIVERSAL/index.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="StudioUniversalLatinAmerica.us@South",Studio Universal Latin America South
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/53.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="TCM.us@East",TCM (720p)
+http://edge02.cdn.omxx.net/live/en/us/unit/tcm/index.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="TCMLatinAmerica.us@Panregional",TCM Latin America (1080p)
+http://181.78.14.26:4000/play/a04d/index.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="TCMLatinAmerica.us@Panregional",TCM Latin America (1080p)
+http://190.121.140.222:8081/TCM/index.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="TCMLatinAmerica.us@Chile",TCM Latin America Chile (1080p)
+https://streaming.onnethn.com/TCM_HD/playlist.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="TCMLatinAmerica.us@South",TCM Latin America South (1080p)
+http://45.171.64.30:6060/play/a014/index.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="TNTLatinAmerica.us@Center",TNT Latin America (1080p)
+http://45.171.64.30:6060/play/a03i/index.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="TNTLatinAmerica.us@Pacific",TNT Latin America Pacific (1080p)
+http://38.250.174.39:8199/play/a03b/index.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="TNTLatinAmerica.us@Pacific",TNT Latin America Pacific (1080p)
+http://190.121.140.222:8081/TNT/index.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="TNTLatinAmerica.us@South",TNT Latin America South
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18
+https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/tnt/chunks.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="TNTSeriesLatinAmerica.us@South",TNT Series Latin America South
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18
+https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/TNTseries.stream/chunks.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="UniversalCinema.us@SD",Universal Cinema (1080p)
+http://45.167.1.138:8000/play/a06m
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="UniversalCinema.us@SD",Universal Cinema (1080p)
+http://168.196.127.137:6001/play/a09b/index.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="UniversalComedy.us@SD",Universal Comedy (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/universalcomedy/playlist.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="UniversalCrime.us@East",Universal Crime (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/universalcrime/playlist.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="UniversalTVLatinAmerica.us@Panregional",Universal TV Latin America (1080p)
+http://38.250.174.39:8199/play/a01f/index.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="UniversalTVLatinAmerica.us@Panregional",Universal TV Latin America (1080p)
+http://138.121.15.230:9002/UNIVERSAL-CHANNEL/index.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="UniversalTVLatinAmerica.us@Mexico",Universal TV Latin America Mexico (720p)
+https://streaming.onnethn.com/UNIVERSAL_HD/playlist.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="WarnerChannel.us@Panregional",Warner Channel (1080p)
+http://38.250.174.39:8199/play/a03u/index.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="WarnerChannel.us@Panregional",Warner Channel (720p)
+http://181.78.197.59:8000/play/a07s/index.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="WarnerChannel.us@Colombia",Warner Channel Colombia (1080p)
+https://tinyurl.com/COLwarnerchannel
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="WarnerChannel.us@Mexico",Warner Channel Mexico (1080p) [Geo-blocked]
+http://15.204.246.24:8080/WarnerChannelHD/index.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="WarnerChannel.us@South",Warner Channel South
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/68.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="ParamountMovieChannel.us@SD",Paramount Movie Channel
+https://jmp2.uk/plu-5cb0cae7a461406ffe3f5213.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="",Universal Action (720p)
+https://jmp2.uk/plu-654933e253fc970008390114.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="UniversalCrime.us@East",Universal Crime (720p)
+https://jmp2.uk/plu-6549341853fc9700083901ac.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="",Universal Monsters (720p)
+https://jmp2.uk/plu-65a9b20f0c7ff50008d3a3b6.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="AMCenEspanol.us@SD",AMC en Español (720p) [Geo-blocked]
+https://pb-fmbyorn1d0n1n.akamaized.net/v1/amc_amcespanol_3/samsungheadend_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="AMCenEspanol.us@SD",AMC en Español (1080p)
+https://amc-amcespanol-1-us.vizio.wurl.tv/playlist.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="",Universal Action (1080p)
+https://xumo-xumoent-ch828-w6val.fast.nbcuni.com/live/master.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="",Universal Monsters (1080p)
+https://xumo-xumoent-ch824-d4q5c.fast.nbcuni.com/live/master.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="",Universal Westerns (1080p)
+https://xumo-xumoent-ch834-iwtka.fast.nbcuni.com/live/master.m3u8
+#EXTINF:-1 group-title="🎬 PREMIUM / HBO" tvg-id="TVUniversalUruguay.uy@SD",TV Universal Uruguay
+https://stream.universal.org.uy/hls/0/stream.m3u8
